@@ -1,4 +1,4 @@
-# Hi, I'm Toby Nguyen 👋
+# Hi, I'm Toby Nguyen
 
 Computer Science graduate (UBC, 2026) based in Calgary. I build full-stack, real-time web apps with TypeScript, React, and Node.js, and I've also worked on computer vision pipelines and Unity games.
 
